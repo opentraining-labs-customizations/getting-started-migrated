@@ -1,8 +1,8 @@
 {
     "realm": "eap",
-    "auth-server-url": "http://localhost:8081/",
+    "auth-server-url": "https://keycloak-coolstore-eap8.apps.cluster-<GUID>.dynamic.redhatworkshops.io/",
     "ssl-required": "external",
     "resource": "eap-app",
     "public-client": true,
     "confidential-port": 0
-  }
+}
